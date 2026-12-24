@@ -1,11 +1,3 @@
-<p align="center">
-  <img
-    src="./github-banner.png"
-    alt="Thiago Suassuna - Software Engineering and Cybersecurity"
-    width="100%"
-  />
-</p>
-
 <div align="center">
 
 # Thiago Suassuna
