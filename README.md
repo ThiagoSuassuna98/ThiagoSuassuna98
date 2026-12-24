@@ -2,6 +2,8 @@
 
 # Thiago Suassuna
 
+</div>
+
 <div align="center">
 
 ### SOFTWARE DEVELOPER · COMPUTER SCIENCE GRADUATE
