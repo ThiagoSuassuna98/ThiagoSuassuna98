@@ -144,6 +144,14 @@ Projeto dedicado à modelagem e engenharia de bancos de dados relacionais.
 
 [🔗 Repository](https://github.com/ThiagoSuassuna98/database-engineering-lab)
 
+
+## 🏆 [Achievements](https://github.com/ThiagoSuassuna98?tab=achievements)
+
+Explore my GitHub achievements and milestones.
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Achievements-181717?style=for-the-badge&logo=github)](https://github.com/ThiagoSuassuna98?tab=achievements)
+
+
 ## 📫 Contato | Connect
 
 - **GitHub:** [ThiagoSuassuna98](https://github.com/ThiagoSuassuna98)
